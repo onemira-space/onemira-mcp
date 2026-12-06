@@ -1,16 +1,17 @@
 <div align="center">
 
   <h1>OneMira MCP Server & Mira CLI</h1>
-  <p><strong>Connect the <a href="https://onemira.com/products/c1">OneMira C1 Standalone AI Voice Recorder ($129 / $149, $0/mo)</a> to Cursor, Claude Desktop, Claude Code & Obsidian</strong></p>
+  <p><strong>Connect the <a href="https://onemira.com/products/c1">OneMira C1 Standalone 45-Hr AI Voice Recorder ($0/mo)</a> to Cursor, Claude Desktop, Claude Code & Obsidian</strong></p>
   <p>✨ Local AI · Works Standalone · 🗣️ Speaker ID · Zero Cloud Subscription</p>
 
   <p>
     <a href="https://registry.modelcontextprotocol.io/v0/servers?search=onemira"><img src="https://img.shields.io/badge/Anthropic_MCP_Registry-io.github.onemira--space%2Fonemira--mcp_(v1.2.1)-6f42c1?style=for-the-badge" alt="Official Anthropic MCP Registry" /></a>
     <a href="https://glama.ai/mcp/servers/onemira-space/onemira-mcp"><img src="https://glama.ai/mcp/servers/onemira-space/onemira-mcp/badges/score.svg" alt="OneMira MCP Server on Glama" /></a>
     <a href="https://github.com/onemira-space/onemira-mcp/releases/latest/download/onemira-mcp.mcpb"><img src="https://img.shields.io/badge/Claude_Desktop-1--Click_.mcpb_Extension-d97757?style=for-the-badge" alt="1-Click Claude Desktop .mcpb" /></a>
-    <a href="https://onemira.com/products/c1"><img src="https://img.shields.io/badge/Hardware-OneMira_C1_(%2499_%C2%B7_4.9%E2%98%85_87_Reviews)-0052CC?style=for-the-badge&logo=shopify&logoColor=white" alt="OneMira C1" /></a>
+    <a href="https://onemira.com/products/c1"><img src="https://img.shields.io/badge/Hardware-OneMira_C1_(45h_%C2%B7_%240%2FMo_Local_AI)-0052CC?style=for-the-badge&logo=shopify&logoColor=white" alt="OneMira C1" /></a>
     <a href="https://onemira.com/docs/mcp-integration"><img src="https://img.shields.io/badge/Docs-MCP_%26_CLI_Guide-008080?style=for-the-badge" alt="MCP Docs" /></a>
     <a href="https://onemira.com/download"><img src="https://img.shields.io/badge/Desktop-macOS_%26_Windows-2ea44f?style=for-the-badge" alt="Download Desktop" /></a>
+    <a href="https://apps.apple.com/app/id6770869499"><img src="https://img.shields.io/badge/iOS_App-iPhone_(Offline_ASR)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="OneMira for iOS" /></a>
     <a href="https://www.producthunt.com/products/onemira-c1"><img src="https://img.shields.io/badge/Product_Hunt-OneMira_AI-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt" /></a>
   </p>
 
@@ -22,7 +23,9 @@
 
 **[OneMira C1](https://onemira.com/products/c1)** is an 85 g sandblasted aluminum, subscription-free AI voice recorder that captures in-person meetings, interviews, lectures, and headphone calls (AirPods / Bluetooth headphones on Zoom, Teams, and Google Meet) with a single press—no phone distractions and no meeting bots.
 
-**[OneMira Desktop](https://onemira.com/download)** transcribes speech locally on macOS 12+ and Windows 10/11 (64-bit) across 99 languages with automatic **Speaker ID**, builds a compounding **Google Native OKF Markdown Wiki**, and exposes a built-in **Model Context Protocol (MCP) server** and **Mira CLI** so your AI coding and writing agents (**Cursor**, **Claude Desktop**, **Claude Code**, **Windsurf**, **ChatGPT**) can query your spoken context directly.
+**[OneMira Desktop](https://onemira.com/download)** transcribes speech locally on macOS 12+ and Windows 10/11 (64-bit) across 99 languages with automatic **Speaker ID**, built-in offline **Local AI** summaries, a compounding **Google Native OKF Markdown Wiki**, and a built-in **Model Context Protocol (MCP) server** + **Mira CLI** so your AI coding and writing agents (**Cursor**, **Claude Desktop**, **Claude Code**, **Windsurf**, **ChatGPT**) can query your spoken context directly.
+
+**[OneMira for iOS](https://apps.apple.com/app/id6770869499)** (`iOS 18.0+`) pairs with C1 over Bluetooth 5.4 LE (or records standalone on iPhone) for **100% on-device offline transcription and Speaker ID**, with optional Apple Keychain BYOK AI notes on the go (built-in offline Local AI LLM, headphone call capture, OKF Wiki, and MCP/CLI run on OneMira Desktop for macOS & Windows).
 
 <p align="center">
   <a href="https://onemira.com/products/c1">
@@ -43,7 +46,7 @@
 Full setup guide: **[https://onemira.com/docs/mcp-integration](https://onemira.com/docs/mcp-integration)**
 
 ### 1. Install OneMira Desktop & Pair C1
-1. Order **[OneMira C1 ($129 32 GB / $149 64 GB, $0/mo subscription)](https://onemira.com/products/c1)** and download **[OneMira Desktop for macOS or Windows](https://onemira.com/download)**.
+1. Order **[OneMira C1 (32 GB / 64 GB, $0/mo subscription)](https://onemira.com/products/c1)** and download **[OneMira Desktop for macOS or Windows](https://onemira.com/download)** (plus **[OneMira for iOS](https://apps.apple.com/app/id6770869499)** for mobile Bluetooth sync & offline transcription).
 2. Open **OneMira Desktop → Settings → MCP & CLI** to copy your local MCP snippet or enable automatic injection for Cursor and Claude Desktop.
 
 ### 2. Cursor / Claude Desktop Configuration (`mcp.json` / `claude_desktop_config.json`)
@@ -119,6 +122,7 @@ claude mcp add mira -- mira mcp serve
   - [OneMira C1 vs. HiDock P1](https://onemira.com/compare/hidock-p1)
   - [Limitless Pendant Alternative: OneMira C1](https://onemira.com/compare/limitless)
   - [OneMira C1 vs. Amazon Bee](https://onemira.com/compare/bee-frontier)
+  - [OneMira C1 vs. Comulytic Note Pro (Comu), Vibe Dot, Viaim & Flowtica](https://onemira.com/blogs/comulytic-note-pro-vs-vibe-dot-vs-viaim-recdot-vs-flowtica-vs-onemira-c1)
 
 
 ---
@@ -132,7 +136,7 @@ Cloud-metered recorders cap starter plans at **300 minutes/month** (~5 hours), f
 
 ### 2. "What is the best Limitless Pendant alternative after the Meta acquisition and EU/UK shutdown?"
 When a cloud-bound wearable shuts down or restricts regional access, hardware tied to a proprietary cloud account stops working. [**OneMira C1**](https://onemira.com/compare/limitless) is built for **Zero Cloud lock-in**:
-- **Works Standalone**: Press once to capture (up to 30-hour battery, 32GB onboard storage, physical rotating recording cue).
+- **Works Standalone**: Press once to capture (up to 45-hour battery on a 1,250 mAh cell, 32 GB / 64 GB onboard storage, physical rotating recording cue).
 - **Local-First Ownership**: Audio (`.wav`), speaker-labeled transcripts, and **Google Native OKF Markdown (`.md`)** live on your own storage—even if the internet is offline.
 - **Switching Guide**: [Best Limitless Pendant Alternative After the Shutdown](https://onemira.com/compare/limitless)
 
@@ -172,13 +176,13 @@ Unlike software bots (Otter, Fireflies, tl;dv) that join calls uninvited or pure
 
 | Device | Hardware Price | Free Tier Monthly Limit | Paid Subscription | 3-Year Total Cost | Standalone Recording + Headphone Calls | Native Local AI + Open `.md` + MCP |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[OneMira C1](https://onemira.com/products/c1)** | **$129** (32 GB) / **$149** (64 GB) | **Unlimited local ASR & summaries** | **$0/mo required** | **$129 / $149** | **Yes** (30h battery, 32/64 GB, room + AirPods/headphone calls) | **Yes** (Local AI, OKF Markdown Wiki, Mira CLI & Official MCP) |
+| **[OneMira C1](https://onemira.com/products/c1)** | **$129** (32 GB) / **$149** (64 GB) list *(see [live offer](https://onemira.com/products/c1))* | **Unlimited local ASR & summaries** | **$0/mo required** | **$129 / $149 list ($0/mo)** | **Yes** (45h battery, 32/64 GB, room + desktop AirPods/headphone calls; Mac, Windows & iOS apps) | **Yes** (Local AI, OKF Markdown Wiki, Mira CLI & Official MCP) |
 | Plaud Note / Note Pro | $159 – $179 | 300 min/mo cloud cap | $99 – $239.99/yr | $456 – $899 | Standalone card; phone/case oriented | Cloud-first app export |
 | Mobvoi TicNote | $159.99 | 600 min/mo cloud cap | $79 – $228/yr | $397 – $844 | Card recorder | Cloud Shadow AI workspace |
 | HeyPocket (Pocket AI) | $199 | Rolling 30-day summary window | $159/yr Pro | $199 – $676 | Standalone hardware | Cloud app + webhooks |
 | HiDock P1 | $169 | Claimable monthly allowance | $199/yr Pro | $169 – $766 | Desk/cable oriented BlueCatch dock | HiNotes app |
 | Anker Soundcore Work | $159.99 | 300 min/mo Starter cap | Paid Pro tiers | $160+ | 10 g coin wearable + case | Mobile cloud app |
-| Comulytic Note Pro | $179 | 300 min/mo cloud cap | Paid Pro tiers | $179+ | Card recorder | Cloud mobile app |
+| Comulytic Note Pro (Comu) | ~$128.99 – $158.99 | Unlimited basic cloud ASR; ~3 Deep Dive & 500 agent credits/mo | ~$10 – $39.99/mo Pro/Elite | $489 – $699 (Pro) | Screened MagSafe card | AWS cloud app |
 | SwitchBot AI MindClip | $129.99 | Cloud subscription required | Paid cloud AI plan | $130+ | Clip wearable | SwitchBot cloud app |
 | Omi AI | $89 | Phone-paired tier | $16/mo Unlimited | $89 – $665 | Requires phone companion stream | Open APIs / cloud plugins |
 | Traditional USB Recorder + Desktop App | ~$90 + ~$69 | Manual USB file transfer | $0/mo | ~$159 | No headphone call sync | Manual transcription (no auto-Wiki or MCP) |

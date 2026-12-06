@@ -7,7 +7,7 @@ description: Query and update real-time local meeting transcripts, 99-language s
 
 Use this skill whenever the user asks about spoken meetings, in-person conversations, headphone/AirPods calls, speaker commitments, action items, or project wikis captured by **[OneMira C1](https://onemira.com/products/c1)** and **OneMira Desktop**.
 
-## Available MCP Tools (`@onemira/mcp-server`)
+## Available MCP Tools (`io.github.onemira-space/onemira-mcp` · `mira mcp serve`)
 
 - `mira_search` — Full-text and semantic search across local meeting transcripts and OKF Markdown Wiki pages (`sessions/`, `wiki/people/`, `wiki/topics/`, `tasks.md`).
 - `mira_sessions` — Browse or inspect recorded sessions (`list`, `show`, `active`), including live ongoing recordings.

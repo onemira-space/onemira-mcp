@@ -21,6 +21,8 @@
 
 ## Overview
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-onemira-space-onemira-mcp-f6d17cfe/badge.svg)](https://www.tensorblock.co/mcp/servers/github-onemira-space-onemira-mcp-f6d17cfe)
+
 **[OneMira C1](https://onemira.com/products/c1)** is an 85 g sandblasted aluminum, subscription-free AI voice recorder that captures in-person meetings, interviews, lectures, and headphone calls (AirPods / Bluetooth headphones on Zoom, Teams, and Google Meet) with a single press—no phone distractions and no meeting bots.
 
 **[OneMira Desktop](https://onemira.com/download)** transcribes speech locally on macOS 12+ and Windows 10/11 (64-bit) across 99 languages with automatic **Speaker ID**, built-in offline **Local AI** summaries, a compounding **Google Native OKF Markdown Wiki**, and a built-in **Model Context Protocol (MCP) server** + **Mira CLI** so your AI coding and writing agents (**Cursor**, **Claude Desktop**, **Claude Code**, **Windsurf**, **ChatGPT**) can query your spoken context directly.
